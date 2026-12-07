@@ -1,0 +1,10 @@
+{
+  "name": "eni-resume-skills",
+  "interface": { "displayName": "Master Resume Updater" },
+  "plugins": [{
+    "name": "master-resume-updater",
+    "source": { "source": "local", "path": "./plugins/master-resume-updater" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Productivity"
+  }]
+}

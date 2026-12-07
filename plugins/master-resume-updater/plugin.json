@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "master-resume-updater",
+  "version": "1.0.0",
+  "description": "Maintain a comprehensive master resume from notes, project evidence and reviews.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Master Resume Updater",
+        "shortDescription": "Update your master resume",
+        "longDescription": "Turn new evidence into resume bullets, reconcile resume.lol and Google Drive copies, and identify achievements that need more detail. Saving requires the resume authoring skill and an authenticated resumes-lol connection.",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/eni-akin/master-resume-updater",
+        "supportURL": "https://github.com/eni-akin/master-resume-updater/issues",
+        "defaultPrompt": ["Update my master resume from my project notes."]
+      }
+    }
+  }
+}

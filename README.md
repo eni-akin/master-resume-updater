@@ -4,18 +4,18 @@ A Codex skill for turning project notes, reviews, and other evidence into a mast
 
 ## Get started
 
-Clone this repository and open the checkout as a project in Codex.
+Install with a Codex CLI that supports the plugin commands below. Run these from any directory.
 
 ```sh
-git clone https://github.com/eni-akin/master-resume-updater.git
-cd master-resume-updater
+codex plugin marketplace add eni-akin/master-resume-updater
+codex plugin add master-resume-updater@eni-resume-skills
 ```
 
-To save a resume, Codex needs the separate `resume` authoring skill with Jake’s Resume template and an authenticated `resumes-lol` MCP connection. These are prerequisites you provide separately. To update a Google Doc, also connect Google Drive with edit access to that document. The updater’s [skill instructions](.agents/skills/master-resume-updater/SKILL.md) list the optional writing and formatting helpers.
+To save a resume, Codex needs the separate `resume` authoring skill with Jake’s Resume template and an authenticated `resumes-lol` MCP connection. These are prerequisites you provide separately. To update a Google Doc, also connect Google Drive with edit access to that document. The updater’s [skill instructions](plugins/master-resume-updater/skills/master-resume-updater/SKILL.md) list the optional writing and formatting helpers.
 
 ## Try an update
 
-In the project chat, name your master resume and describe something you did. For example, someone who built an internal dashboard could write:
+In a new Codex chat, name your master resume and describe something you did. For example, someone who built an internal dashboard could write:
 
 > $master-resume-updater Update my “Engineering Master” resume. During my internship I built a dashboard that showed failed nightly imports. The support team used it to decide which imports to rerun.
 
