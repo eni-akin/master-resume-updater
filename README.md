@@ -2,16 +2,29 @@
 
 A Codex skill for turning project notes, reviews, and other evidence into a master resume you can draw from when applying for jobs. It updates the relevant role or project, merges achievements you’ve already recorded, and keeps the detail that a shorter application resume might leave out.
 
-## Get started
+## Install from the Codex CLI
 
-Install with a Codex CLI that supports the plugin commands below. Run these from any directory.
+This repository publishes the plugin through its own Codex marketplace, `eni-resume-skills`. With a Codex CLI that supports `codex plugin`, run these commands from any directory.
 
 ```sh
 codex plugin marketplace add eni-akin/master-resume-updater
 codex plugin add master-resume-updater@eni-resume-skills
 ```
 
-To save a resume, Codex needs the separate `resume` authoring skill with Jake’s Resume template and an authenticated `resumes-lol` MCP connection. These are prerequisites you provide separately. To update a Google Doc, also connect Google Drive with edit access to that document. The updater’s [skill instructions](plugins/master-resume-updater/skills/master-resume-updater/SKILL.md) list the optional writing and formatting helpers.
+Check the installation before starting a new chat.
+
+```sh
+codex plugin list --marketplace eni-resume-skills
+```
+
+Look for `master-resume-updater@eni-resume-skills` with the status `installed, enabled`.
+
+### Before your first save
+
+- **For resume.lol**, provide the separate `resume` authoring skill with Jake’s Resume template and authenticate the `resumes-lol` MCP connection in Codex.
+- **For a Google Drive copy**, connect Google Drive with edit access to the master document.
+
+The [skill instructions](plugins/master-resume-updater/skills/master-resume-updater/SKILL.md) list the optional writing and formatting helpers.
 
 ## Try an update
 
